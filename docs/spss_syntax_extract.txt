@@ -1,0 +1,238 @@
+========================================================================
+FILE: General Health Dimensions Regression.spv
+========================================================================
+Entries: 57 | Log XMLs: 7 | Headings: 7
+
+Viewer Sections:
+  - outputViewer0000000001_heading.xml: Output | Regression | Title | Notes | Variables Entered/Removed | Model Summary | ANOVA | Coefficients
+  - outputViewer0000000003_heading.xml: Output | Regression | Title | Notes | Variables Entered/Removed | Model Summary | ANOVA | Coefficients
+  - outputViewer0000000005_heading.xml: Output | Regression | Title | Notes | Variables Entered/Removed | Model Summary | ANOVA | Coefficients
+  - outputViewer0000000007_heading.xml: Output | Regression | Title | Notes | Variables Entered/Removed | Model Summary | ANOVA | Coefficients
+  - outputViewer0000000009_heading.xml: Output | Regression | Title | Notes | Variables Entered/Removed | Model Summary | ANOVA | Coefficients
+  - outputViewer0000000011_heading.xml: Output | Regression | Title | Notes | Variables Entered/Removed | Model Summary | ANOVA | Coefficients
+  - outputViewer0000000013_heading.xml: Output | Regression | Title | Notes | Variables Entered/Removed | Model Summary | ANOVA | Coefficients
+
+Extracted SPSS Syntax Logs:
+
+[outputViewer0000000000.xml]
+  REGRESSION
+  /MISSING PAIRWISE
+  /STATISTICS COEFF OUTS R ANOVA
+  /CRITERIA=PIN(.‎‪05‬) POUT(.‎‪10‬)
+  /NOORIGIN
+  /DEPENDENT x‎‪11‬
+  /METHOD=STEPWISE x‎‪1‬ x‎‪2‬ x‎‪3‬ x‎‪4‬ x‎‪7‬ x‎‪6‬ x‎‪8‬ x‎‪9‬ x‎‪10‬ x‎‪16‬ x‎‪17‬ x‎‪19‬ x‎‪21‬ x‎‪22‬ x‎‪23‬ x‎‪24‬ x‎‪25‬ x‎‪26‬ x‎‪27‬ x‎‪28‬ x‎‪29‬ x‎‪30‬ x‎‪31‬ x‎‪32‬ x‎‪33‬ x‎‪34‬ x‎‪35‬ x‎‪36‬ x‎‪37‬ x‎‪38‬ x‎‪39‬ x‎‪40‬ x‎‪41‬ x‎‪42‬ x‎‪43‬ x‎‪44‬ x‎‪45‬ x‎‪46‬ x‎‪47‬ x‎‪48‬ x‎‪49‬ x‎‪50‬ x‎‪51‬ ‏‫س350‬.
+
+[outputViewer0000000002.xml]
+  REGRESSION
+  /MISSING PAIRWISE
+  /STATISTICS COEFF OUTS R ANOVA
+  /CRITERIA=PIN(.‎‪05‬) POUT(.‎‪10‬)
+  /NOORIGIN
+  /DEPENDENT x‎‪12‬
+  /METHOD=STEPWISE x‎‪1‬ x‎‪2‬ x‎‪3‬ x‎‪4‬ x‎‪7‬ x‎‪6‬ x‎‪8‬ x‎‪9‬ x‎‪10‬ x‎‪16‬ x‎‪17‬ x‎‪19‬ x‎‪21‬ x‎‪22‬ x‎‪23‬ x‎‪24‬ x‎‪25‬ x‎‪26‬ x‎‪27‬ x‎‪28‬ x‎‪29‬ x‎‪30‬ x‎‪31‬ x‎‪32‬ x‎‪33‬ x‎‪34‬ x‎‪35‬ x‎‪36‬ x‎‪37‬ x‎‪38‬ x‎‪39‬ x‎‪40‬ x‎‪41‬ x‎‪42‬ x‎‪43‬ x‎‪44‬ x‎‪45‬ x‎‪46‬ x‎‪47‬ x‎‪48‬ x‎‪49‬ x‎‪50‬ x‎‪51‬ ‏‫س350‬.
+
+[outputViewer0000000004.xml]
+  REGRESSION
+  /MISSING PAIRWISE
+  /STATISTICS COEFF OUTS R ANOVA
+  /CRITERIA=PIN(.‎‪05‬) POUT(.‎‪10‬)
+  /NOORIGIN
+  /DEPENDENT x‎‪13‬
+  /METHOD=STEPWISE x‎‪1‬ x‎‪2‬ x‎‪3‬ x‎‪4‬ x‎‪7‬ x‎‪6‬ x‎‪8‬ x‎‪9‬ x‎‪10‬ x‎‪16‬ x‎‪17‬ x‎‪19‬ x‎‪21‬ x‎‪22‬ x‎‪23‬ x‎‪24‬ x‎‪25‬ x‎‪26‬ x‎‪27‬ x‎‪28‬ x‎‪29‬ x‎‪30‬ x‎‪31‬ x‎‪32‬ x‎‪33‬ x‎‪34‬ x‎‪35‬ x‎‪36‬ x‎‪37‬ x‎‪38‬ x‎‪39‬ x‎‪40‬ x‎‪41‬ x‎‪42‬ x‎‪43‬ x‎‪44‬ x‎‪45‬ x‎‪46‬ x‎‪47‬ x‎‪48‬ x‎‪49‬ x‎‪50‬ x‎‪51‬ ‏‫س350‬.
+
+[outputViewer0000000006.xml]
+  REGRESSION
+  /MISSING PAIRWISE
+  /STATISTICS COEFF OUTS R ANOVA
+  /CRITERIA=PIN(.‎‪05‬) POUT(.‎‪10‬)
+  /NOORIGIN
+  /DEPENDENT x‎‪14‬
+  /METHOD=STEPWISE x‎‪1‬ x‎‪2‬ x‎‪3‬ x‎‪4‬ x‎‪7‬ x‎‪6‬ x‎‪8‬ x‎‪9‬ x‎‪10‬ x‎‪16‬ x‎‪17‬ x‎‪19‬ x‎‪21‬ x‎‪22‬ x‎‪23‬ x‎‪24‬ x‎‪25‬ x‎‪26‬ x‎‪27‬ x‎‪28‬ x‎‪29‬ x‎‪30‬ x‎‪31‬ x‎‪32‬ x‎‪33‬ x‎‪34‬ x‎‪35‬ x‎‪36‬ x‎‪37‬ x‎‪38‬ x‎‪39‬ x‎‪40‬ x‎‪41‬ x‎‪42‬ x‎‪43‬ x‎‪44‬ x‎‪45‬ x‎‪46‬ x‎‪47‬ x‎‪48‬ x‎‪49‬ x‎‪50‬ x‎‪51‬ ‏‫س350‬.
+
+[outputViewer0000000008.xml]
+  REGRESSION
+  /MISSING PAIRWISE
+  /STATISTICS COEFF OUTS R ANOVA
+  /CRITERIA=PIN(.‎‪05‬) POUT(.‎‪10‬)
+  /NOORIGIN
+  /DEPENDENT x‎‪15‬
+  /METHOD=STEPWISE x‎‪1‬ x‎‪2‬ x‎‪3‬ x‎‪4‬ x‎‪7‬ x‎‪6‬ x‎‪8‬ x‎‪9‬ x‎‪10‬ x‎‪16‬ x‎‪17‬ x‎‪19‬ x‎‪21‬ x‎‪22‬ x‎‪23‬ x‎‪24‬ x‎‪25‬ x‎‪26‬ x‎‪27‬ x‎‪28‬ x‎‪29‬ x‎‪30‬ x‎‪31‬ x‎‪32‬ x‎‪33‬ x‎‪34‬ x‎‪35‬ x‎‪36‬ x‎‪37‬ x‎‪38‬ x‎‪39‬ x‎‪40‬ x‎‪41‬ x‎‪42‬ x‎‪43‬ x‎‪44‬ x‎‪45‬ x‎‪46‬ x‎‪47‬ x‎‪48‬ x‎‪49‬ x‎‪50‬ x‎‪51‬ ‏‫س350‬.
+
+[outputViewer0000000010.xml]
+  REGRESSION
+  /MISSING PAIRWISE
+  /STATISTICS COEFF OUTS R ANOVA
+  /CRITERIA=PIN(.‎‪05‬) POUT(.‎‪10‬)
+  /NOORIGIN
+  /DEPENDENT x‎‪51‬
+  /METHOD=STEPWISE x‎‪1‬ x‎‪2‬ x‎‪3‬ x‎‪4‬ x‎‪7‬ x‎‪6‬ x‎‪8‬ x‎‪9‬ x‎‪10‬ x‎‪16‬ x‎‪17‬ x‎‪19‬ x‎‪21‬ x‎‪22‬ x‎‪23‬ x‎‪24‬ x‎‪25‬ x‎‪26‬ x‎‪27‬ x‎‪28‬ x‎‪29‬ x‎‪30‬ x‎‪31‬ x‎‪32‬ x‎‪33‬ x‎‪34‬ x‎‪35‬ x‎‪36‬ x‎‪37‬ x‎‪38‬ x‎‪39‬ x‎‪40‬ x‎‪41‬ x‎‪42‬ x‎‪43‬ x‎‪44‬ x‎‪45‬ x‎‪46‬ x‎‪47‬ x‎‪48‬ x‎‪49‬ x‎‪50‬ ‏‫س350‬ x‎‪12‬ x‎‪13‬ x‎‪14‬ x‎‪15‬.
+
+[outputViewer0000000012.xml]
+  REGRESSION
+  /MISSING PAIRWISE
+  /STATISTICS COEFF OUTS R ANOVA
+  /CRITERIA=PIN(.‎‪05‬) POUT(.‎‪10‬)
+  /NOORIGIN
+  /DEPENDENT x‎‪51‬
+  /METHOD=STEPWISE x‎‪1‬ x‎‪2‬ x‎‪3‬ x‎‪4‬ x‎‪7‬ x‎‪6‬ x‎‪8‬ x‎‪9‬ x‎‪10‬ x‎‪16‬ x‎‪17‬ x‎‪19‬ x‎‪21‬ x‎‪22‬ x‎‪23‬ x‎‪24‬ x‎‪25‬ x‎‪26‬ x‎‪27‬ x‎‪28‬ x‎‪29‬ x‎‪30‬ x‎‪31‬ x‎‪32‬ x‎‪33‬ x‎‪34‬ x‎‪35‬ x‎‪36‬ x‎‪37‬ x‎‪38‬ x‎‪39‬ x‎‪40‬ x‎‪41‬ x‎‪44‬ x‎‪45‬ x‎‪46‬ x‎‪47‬ x‎‪48‬ x‎‪49‬ x‎‪50‬ ‏‫س350‬ x‎‪12‬ x‎‪13‬ x‎‪14‬ x‎‪15‬.
+
+
+========================================================================
+FILE: Not Depression.spv
+========================================================================
+Entries: 108 | Log XMLs: 5 | Headings: 13
+
+Viewer Sections:
+  - outputViewer0000000000_heading.xml: Output | Factor Analysis | Log | Title | Notes | Correlation Matrix | Communalities | Total Variance Explained
+  - outputViewer0000000001_heading.xml: Output | Reliability | Log | Title | Notes | Scale: ALL VARIABLES | Title | Case Processing Summary
+  - outputViewer0000000002_heading.xml: Output | Frequencies | Log | Title | Notes | Active Dataset | Statistics
+  - outputViewer0000000003_heading.xml: Output | Oneway | Log | Title | Notes | Descriptives | ANOVA | Post Hoc Tests
+  - outputViewer0000000004_heading.xml: Output | Correlations | Log | Title | Notes | Descriptive Statistics | Correlations
+  - outputViewer0000000005_heading.xml: Output | Regression | Log | Title | Notes | Descriptive Statistics | Correlations | Variables Entered/Removed
+  - outputViewer0000000006_heading.xml: Output | Regression | Log | Title | Notes | Descriptive Statistics | Correlations | Variables Entered/Removed
+  - outputViewer0000000007_heading.xml: Output | Regression | Log | Title | Notes | Descriptive Statistics | Correlations | Variables Entered/Removed
+  - outputViewer0000000009_heading.xml: Output | Reliability | Title | Notes | Scale: ALL VARIABLES | Title | Case Processing Summary | Reliability Statistics
+  - outputViewer0000000011_heading.xml: Output | Reliability | Title | Notes | Scale: ALL VARIABLES | Title | Case Processing Summary | Reliability Statistics
+  - outputViewer0000000013_heading.xml: Output | Regression | Title | Notes | Descriptive Statistics | Correlations | Variables Entered/Removed | Model Summary
+  - outputViewer0000000015_heading.xml: Output | Regression | Title | Notes | Descriptive Statistics | Correlations | Variables Entered/Removed | Model Summary
+  - outputViewer0000000017_heading.xml: Output | Regression | Title | Notes | Descriptive Statistics | Correlations | Variables Entered/Removed | Model Summary
+
+Extracted SPSS Syntax Logs:
+
+[outputViewer0000000008.xml]
+  RELIABILITY
+  /VARIABLES=v030 v031 v032 v110 v111 v112 v127 v128 v129
+  /SCALE('ALL VARIABLES') ALL
+  /MODEL=ALPHA
+  /STATISTICS=DESCRIPTIVE SCALE
+  /SUMMARY=TOTAL.]]>
+
+[outputViewer0000000010.xml]
+  RELIABILITY
+  /VARIABLES=v030 v031 v032 v110 v111 v127 v128 v129
+  /SCALE('ALL VARIABLES') ALL
+  /MODEL=ALPHA
+  /STATISTICS=DESCRIPTIVE SCALE
+  /SUMMARY=TOTAL.]]>
+
+[outputViewer0000000012.xml]
+  COMPUTE x72.1=MEAN(v030,v031,v032,v110,v111,v127,v128,v129).
+  VARIABLE LABELS  x72.1 'COMPUTE x72.1=MEAN(v030,v031,v032,v110,v111,v127,v128,v129)'.
+  EXECUTE.
+  REGRESSION
+  /DESCRIPTIVES MEAN STDDEV CORR SIG N
+  /MISSING PAIRWISE
+  /STATISTICS COEFF OUTS R ANOVA CHANGE
+  /CRITERIA=PIN(.05) POUT(.10)
+  /NOORIGIN
+  /DEPENDENT x15
+  /METHOD=STEPWISE dv01 dv04 dv05 dv06 dv07 dv08 dv09 dv10 dv13 dv15 dv16 dv19 dv20 dv21 dv22
+  dv23 x1 x2 x3 x4 x5 x6 x7 x8 x9 x10 x16 x17 x19 x20 x21 x22 x23.1 x24 x25 x26 x27 x28 x29 x30 x31
+  x32 x33 x34 x35 x37 x38 x39 x40 x41 x42 x43 x44 x45 x46 x47 x48 x49 x50 x51 x52 x53 x62 x61 x63
+  x64 x65 x66 x67 x68 x61.5 x69 x70 x71 x72 x72.1
+  /RESIDUALS DURBIN.]]>
+
+[outputViewer0000000014.xml]
+  REGRESSION
+  /DESCRIPTIVES MEAN STDDEV CORR SIG N
+  /MISSING PAIRWISE
+  /STATISTICS COEFF OUTS R ANOVA CHANGE
+  /CRITERIA=PIN(.05) POUT(.10)
+  /NOORIGIN
+  /DEPENDENT x15
+  /METHOD=STEPWISE dv01 dv04 dv05 dv06 dv07 dv08 dv09 dv10 dv13 dv15 dv16 dv19 dv20 dv21 dv22
+  dv23 x1 x2 x3 x4 x6 x7 x8 x9 x16 x17 x19 x20 x21 x22 x23.1 x24 x25 x26 x27 x28 x29 x30 x31
+  x32 x33 x34 x35 x37 x38 x39 x40 x41 x42 x43 x44 x45 x46 x47 x48 x49 x50 x51 x62 x61 x63
+  x64 x65 x66 x67 x68 x61.5 x69 x70 x71 x72.1
+  /RESIDUALS DURBIN.]]>
+
+[outputViewer0000000016.xml]
+  REGRESSION
+  /DESCRIPTIVES MEAN STDDEV CORR SIG N
+  /MISSING PAIRWISE
+  /STATISTICS COEFF OUTS R ANOVA CHANGE
+  /CRITERIA=PIN(.05) POUT(.10)
+  /NOORIGIN
+  /DEPENDENT x15
+  /METHOD=STEPWISE dv01 dv04 dv05 dv06 dv07 dv08 dv09 dv10 dv13 dv15 dv16 dv19 dv20 dv21 dv22
+  dv23 x1 x2 x3 x4 x6 x7 x8 x9 x16 x17 x19 x20 x21 x22 x23.1 x24 x25 x26 x27 x28 x29 x30 x31
+  x32 x33 x34 x35 x37 x38 x39 x41 x42 x43 x44 x45 x46 x47 x48 x49 x50 x51 x53 x62 x61 x63
+  x64 x65 x66 x67 x68 x61.5 x69 x70 x71
+  /RESIDUALS DURBIN.]]>
+
+
+========================================================================
+FILE: بهداشت افسردگی.spv
+========================================================================
+Entries: 29 | Log XMLs: 4 | Headings: 4
+
+Viewer Sections:
+  - outputViewer0000000001_heading.xml: Output | Reliability | Title | Notes | Scale: ALL VARIABLES | Title | Case Processing Summary | Reliability Statistics
+  - outputViewer0000000003_heading.xml: Output | Reliability | Title | Notes | Scale: ALL VARIABLES | Title | Case Processing Summary | Reliability Statistics
+  - outputViewer0000000005_heading.xml: Output | Reliability | Title | Notes | Scale: ALL VARIABLES | Title | Case Processing Summary | Reliability Statistics
+  - outputViewer0000000007_heading.xml: Output | Reliability | Title | Notes | Scale: ALL VARIABLES | Title | Case Processing Summary | Reliability Statistics
+
+Extracted SPSS Syntax Logs:
+
+[outputViewer0000000000.xml]
+  RELIABILITY
+  /VARIABLES=س109 س110 س111 س112 س113 س114 س115
+  /SCALE('ALL VARIABLES') ALL
+  /MODEL=ALPHA
+  /STATISTICS=DESCRIPTIVE
+  /SUMMARY=TOTAL.]]>
+
+[outputViewer0000000002.xml]
+  RELIABILITY
+  /VARIABLES=س109 س110 س112 س113 س114 س115
+  /SCALE('ALL VARIABLES') ALL
+  /MODEL=ALPHA
+  /STATISTICS=DESCRIPTIVE
+  /SUMMARY=TOTAL.]]>
+
+[outputViewer0000000004.xml]
+  RELIABILITY
+  /VARIABLES=س109 س110 س111 س112 س113 س114 س115
+  /SCALE('ALL VARIABLES') ALL
+  /MODEL=ALPHA
+  /STATISTICS=DESCRIPTIVE
+  /SUMMARY=TOTAL.]]>
+
+[outputViewer0000000006.xml]
+  RELIABILITY
+  /VARIABLES=س109 س110 س112 س113 س114 س115
+  /SCALE('ALL VARIABLES') ALL
+  /MODEL=ALPHA
+  /STATISTICS=DESCRIPTIVE
+  /SUMMARY=TOTAL.]]>
+
+
+========================================================================
+FILE: بهداشت روان کل.spv
+========================================================================
+Entries: 15 | Log XMLs: 2 | Headings: 2
+
+Viewer Sections:
+  - outputViewer0000000001_heading.xml: Output | Reliability | Title | Notes | Scale: ALL VARIABLES | Title | Case Processing Summary | Reliability Statistics
+  - outputViewer0000000003_heading.xml: Output | Reliability | Title | Notes | Active Dataset | Scale: ALL VARIABLES | Title | Case Processing Summary
+
+Extracted SPSS Syntax Logs:
+
+[outputViewer0000000000.xml]
+  RELIABILITY
+  /VARIABLES=س89 س90 س91 س92 س93 س94 س95 س96 س97 س98 س99 س100 س101 س102 س103 س104 س105 س106 س107 س108 س109 س110 س111 س112 س113 س114 س115
+  /SCALE('ALL VARIABLES') ALL
+  /MODEL=ALPHA
+  /STATISTICS=DESCRIPTIVE
+  /SUMMARY=TOTAL.]]>
+
+[outputViewer0000000002.xml]
+  RELIABILITY
+  /VARIABLES=س89 س90 س91 س92 س93 س94 س95 س96 س97 س98 س99 س100 س101 س102 س103 س104 س105 س106 س107
+  س108 س109 س110 س111 س112 س113 س114 س115
+  /SCALE('ALL VARIABLES') ALL
+  /MODEL=ALPHA
+  /STATISTICS=DESCRIPTIVE
+  /SUMMARY=TOTAL.]]>
+
