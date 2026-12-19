@@ -1,0 +1,12 @@
+﻿name,label,min,max,mean,std,domain
+v101,معدل سال گذشته,18.0,21.0,20.04,0.87,04_Raw_School_Teachers_Peers
+v189,ارزش صداقت در جامعه ما,0.0,10.0,4.56,2.82,04_Raw_School_Teachers_Peers
+v190,ارزش صداقت در بین دانش آموزان,0.0,10.0,5.14,2.73,04_Raw_School_Teachers_Peers
+v191,ارزش صداقت برای شما,1.0,10.0,8.13,2.04,04_Raw_School_Teachers_Peers
+v192,درصد روراستی دانش آموزان با هم,0.0,90.0,55.78,24.91,04_Raw_School_Teachers_Peers
+v193,درصد روراستی دانش آموزان با معلمان,0.0,100.0,55.56,27.97,04_Raw_School_Teachers_Peers
+v194,ارزش رعایت حقوق در جامعه ما,0.0,10.0,4.33,2.7,05_Raw_Society_Justice_Trust
+v195,ارزش رعایت حقوق در بین دانش آموزان,0.0,10.0,5.28,2.9,05_Raw_Society_Justice_Trust
+v196,ارزش رعایت حقوق برای شما,0.0,10.0,8.35,1.92,05_Raw_Society_Justice_Trust
+v197,درصد رعایت حقوق دانش آموزان با هم,0.0,100.0,52.79,26.4,05_Raw_Society_Justice_Trust
+v198,درصد رعایت حقوق دانش آموزان با معلمان,0.0,100.0,61.93,28.14,05_Raw_Society_Justice_Trust

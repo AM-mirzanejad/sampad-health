@@ -1,0 +1,671 @@
+{
+  "best_models": [
+    {
+      "dataset": "n134_all_clean_comp",
+      "target": "x11",
+      "n": 134,
+      "p": 55,
+      "p_over_n": 0.41,
+      "model": "Ridge",
+      "cv_r2_mean": 0.529,
+      "cv_r2_std": 0.198,
+      "cv_rmse_mean": 0.333,
+      "logo_r2_mean": 0.394
+    },
+    {
+      "dataset": "n134_all_clean_comp",
+      "target": "x15",
+      "n": 134,
+      "p": 55,
+      "p_over_n": 0.41,
+      "model": "Ridge",
+      "cv_r2_mean": 0.392,
+      "cv_r2_std": 0.116,
+      "cv_rmse_mean": 0.548,
+      "logo_r2_mean": 0.12
+    },
+    {
+      "dataset": "n174_family_comp",
+      "target": "x11",
+      "n": 174,
+      "p": 15,
+      "p_over_n": 0.086,
+      "model": "RandomForest",
+      "cv_r2_mean": 0.384,
+      "cv_r2_std": 0.197,
+      "cv_rmse_mean": 0.386,
+      "logo_r2_mean": -0.178
+    },
+    {
+      "dataset": "n174_family_comp",
+      "target": "x15",
+      "n": 174,
+      "p": 15,
+      "p_over_n": 0.086,
+      "model": "RandomForest",
+      "cv_r2_mean": 0.256,
+      "cv_r2_std": 0.245,
+      "cv_rmse_mean": 0.613,
+      "logo_r2_mean": -0.209
+    },
+    {
+      "dataset": "n174_family_raw72",
+      "target": "x11",
+      "n": 174,
+      "p": 72,
+      "p_over_n": 0.414,
+      "model": "RandomForest",
+      "cv_r2_mean": 0.33,
+      "cv_r2_std": 0.109,
+      "cv_rmse_mean": 0.409,
+      "logo_r2_mean": -0.117
+    },
+    {
+      "dataset": "n174_family_raw72",
+      "target": "x15",
+      "n": 174,
+      "p": 72,
+      "p_over_n": 0.414,
+      "model": "RandomForest",
+      "cv_r2_mean": 0.295,
+      "cv_r2_std": 0.127,
+      "cv_rmse_mean": 0.601,
+      "logo_r2_mean": -0.164
+    }
+  ],
+  "top_stable_n174_x11": [
+    {
+      "variable": "dv01",
+      "selection_prob": 0.887,
+      "mean_std_coef": -0.0728,
+      "sd_std_coef": 0.058,
+      "label": "پایه"
+    },
+    {
+      "variable": "x3",
+      "selection_prob": 0.873,
+      "mean_std_coef": 0.0727,
+      "sd_std_coef": 0.0561,
+      "label": "نظم خانواده هم بختی COMPUTE x3u=MEAN(س26,س27,"
+    },
+    {
+      "variable": "x4",
+      "selection_prob": 0.853,
+      "mean_std_coef": 0.0733,
+      "sd_std_coef": 0.0626,
+      "label": "نظم خانواده هم فکری COMPUTE x4u=MEAN(س29,س30,"
+    },
+    {
+      "variable": "dv05",
+      "selection_prob": 0.813,
+      "mean_std_coef": -0.0683,
+      "sd_std_coef": 0.0669,
+      "label": "سن"
+    },
+    {
+      "variable": "dv07",
+      "selection_prob": 0.707,
+      "mean_std_coef": -0.0174,
+      "sd_std_coef": 0.0416,
+      "label": "تعداد برادر"
+    },
+    {
+      "variable": "dv10",
+      "selection_prob": 0.707,
+      "mean_std_coef": -0.029,
+      "sd_std_coef": 0.0317,
+      "label": "تحصیلات پدر"
+    }
+  ],
+  "top_stable_n134_x11": [
+    {
+      "variable": "x7",
+      "selection_prob": 0.973,
+      "mean_std_coef": 0.1475,
+      "sd_std_coef": 0.0626,
+      "label": "انصاف خانواده COMPUTE x7u=MEAN(س44,س45,س46,س4"
+    },
+    {
+      "variable": "x39",
+      "selection_prob": 0.953,
+      "mean_std_coef": 0.0619,
+      "sd_std_coef": 0.0427,
+      "label": "فرد دستیابی به اهداف"
+    },
+    {
+      "variable": "dv05",
+      "selection_prob": 0.9,
+      "mean_std_coef": -0.0462,
+      "sd_std_coef": 0.033,
+      "label": "سن"
+    },
+    {
+      "variable": "x10",
+      "selection_prob": 0.807,
+      "mean_std_coef": 0.0447,
+      "sd_std_coef": 0.0414,
+      "label": "هویت خانواده COMPUTE x10u=MEAN(س87,س88)"
+    },
+    {
+      "variable": "x36",
+      "selection_prob": 0.8,
+      "mean_std_coef": 0.0308,
+      "sd_std_coef": 0.0294,
+      "label": "فرد عزت نفس"
+    },
+    {
+      "variable": "x52",
+      "selection_prob": 0.767,
+      "mean_std_coef": 0.0435,
+      "sd_std_coef": 0.043,
+      "label": "فرد هویت مدرسه ای و دوستان"
+    },
+    {
+      "variable": "x43",
+      "selection_prob": 0.667,
+      "mean_std_coef": 0.033,
+      "sd_std_coef": 0.0347,
+      "label": "فرد اعتماد"
+    },
+    {
+      "variable": "x2",
+      "selection_prob": 0.613,
+      "mean_std_coef": 0.0284,
+      "sd_std_coef": 0.0383,
+      "label": "نظم خانواده هم دلی COMPUTE x2u=MEAN(س20,س21,س"
+    }
+  ],
+  "top_stable_n134_x15": [
+    {
+      "variable": "x52",
+      "selection_prob": 0.927,
+      "mean_std_coef": 0.1336,
+      "sd_std_coef": 0.0817,
+      "label": "فرد هویت مدرسه ای و دوستان"
+    },
+    {
+      "variable": "x39",
+      "selection_prob": 0.887,
+      "mean_std_coef": 0.0983,
+      "sd_std_coef": 0.0683,
+      "label": "فرد دستیابی به اهداف"
+    },
+    {
+      "variable": "x10",
+      "selection_prob": 0.853,
+      "mean_std_coef": 0.094,
+      "sd_std_coef": 0.0774,
+      "label": "هویت خانواده COMPUTE x10u=MEAN(س87,س88)"
+    },
+    {
+      "variable": "x36",
+      "selection_prob": 0.847,
+      "mean_std_coef": 0.0845,
+      "sd_std_coef": 0.0662,
+      "label": "فرد عزت نفس"
+    },
+    {
+      "variable": "x9",
+      "selection_prob": 0.813,
+      "mean_std_coef": 0.0671,
+      "sd_std_coef": 0.056,
+      "label": "مذهب خانواده COMPUTE x9u=MEAN(س83,س84,س85,س86"
+    },
+    {
+      "variable": "x41",
+      "selection_prob": 0.813,
+      "mean_std_coef": 0.0601,
+      "sd_std_coef": 0.0553,
+      "label": "فرد نظم فردی"
+    },
+    {
+      "variable": "x69",
+      "selection_prob": 0.7,
+      "mean_std_coef": 0.052,
+      "sd_std_coef": 0.0515,
+      "label": "ناراحتی عدم صداقت گروه ها نسبت به من"
+    },
+    {
+      "variable": "x29",
+      "selection_prob": 0.673,
+      "mean_std_coef": 0.0659,
+      "sd_std_coef": 0.0857,
+      "label": "جامعه مشروعیت حکومت"
+    }
+  ],
+  "significant_quadratics_fdr05": [
+    {
+      "x": "x5",
+      "y": "x11",
+      "n": 174,
+      "b_lin": 0.903,
+      "b_quad": 0.596,
+      "p_quad": 2.9981921974682416e-13,
+      "q_fdr": 7.495480493670605e-12
+    },
+    {
+      "x": "x5",
+      "y": "x15",
+      "n": 174,
+      "b_lin": 0.803,
+      "b_quad": 0.563,
+      "p_quad": 3.914000096947288e-11,
+      "q_fdr": 4.89250012118411e-10
+    },
+    {
+      "x": "x6",
+      "y": "x11",
+      "n": 174,
+      "b_lin": 0.647,
+      "b_quad": 0.394,
+      "p_quad": 8.954321165511184e-11,
+      "q_fdr": 8.954321165511184e-10
+    },
+    {
+      "x": "x6",
+      "y": "x15",
+      "n": 174,
+      "b_lin": 0.535,
+      "b_quad": 0.377,
+      "p_quad": 3.923623347660954e-09,
+      "q_fdr": 2.80258810547211e-08
+    },
+    {
+      "x": "x7",
+      "y": "x11",
+      "n": 174,
+      "b_lin": 0.892,
+      "b_quad": 0.564,
+      "p_quad": 8.120732708092145e-19,
+      "q_fdr": 4.060366354046073e-17
+    },
+    {
+      "x": "x7",
+      "y": "x15",
+      "n": 174,
+      "b_lin": 0.703,
+      "b_quad": 0.468,
+      "p_quad": 2.2901245811445228e-11,
+      "q_fdr": 3.8168743019075377e-10
+    },
+    {
+      "x": "x8",
+      "y": "x11",
+      "n": 174,
+      "b_lin": 0.752,
+      "b_quad": 0.476,
+      "p_quad": 9.663897375967352e-08,
+      "q_fdr": 5.368831875537417e-07
+    },
+    {
+      "x": "x8",
+      "y": "x15",
+      "n": 174,
+      "b_lin": 0.731,
+      "b_quad": 0.517,
+      "p_quad": 1.1173502571334608e-08,
+      "q_fdr": 6.98343910708413e-08
+    },
+    {
+      "x": "x9",
+      "y": "x11",
+      "n": 174,
+      "b_lin": 0.46,
+      "b_quad": 0.246,
+      "p_quad": 0.004502088751753019,
+      "q_fdr": 0.016078888399117926
+    },
+    {
+      "x": "x9",
+      "y": "x15",
+      "n": 174,
+      "b_lin": 0.469,
+      "b_quad": 0.216,
+      "p_quad": 0.012068209707083472,
+      "q_fdr": 0.04022736569027823
+    },
+    {
+      "x": "x10",
+      "y": "x11",
+      "n": 174,
+      "b_lin": 0.936,
+      "b_quad": 0.641,
+      "p_quad": 2.327694819337894e-10,
+      "q_fdr": 1.9397456827815783e-09
+    },
+    {
+      "x": "x10",
+      "y": "x15",
+      "n": 174,
+      "b_lin": 0.716,
+      "b_quad": 0.463,
+      "p_quad": 1.3428169382077018e-05,
+      "q_fdr": 6.103713355489554e-05
+    },
+    {
+      "x": "x25",
+      "y": "x11",
+      "n": 134,
+      "b_lin": 0.684,
+      "b_quad": 0.266,
+      "p_quad": 2.1299263431104896e-06,
+      "q_fdr": 1.0649631715552448e-05
+    },
+    {
+      "x": "x25",
+      "y": "x15",
+      "n": 134,
+      "b_lin": 0.575,
+      "b_quad": 0.222,
+      "p_quad": 0.00011557690955116433,
+      "q_fdr": 0.0004815704564631847
+    },
+    {
+      "x": "x46",
+      "y": "x15",
+      "n": 133,
+      "b_lin": -0.115,
+      "b_quad": -0.173,
+      "p_quad": 0.0036921289637302855,
+      "q_fdr": 0.014200496014347253
+    }
+  ],
+  "significant_interactions_p05": [
+    {
+      "x1": "x7",
+      "x2": "dv01",
+      "y": "x11",
+      "n": 174,
+      "b_x1": 0.76,
+      "b_x2": 0.088,
+      "b_interaction": -0.601,
+      "t_int": -6.962,
+      "p_int": 6.9941539761735e-11,
+      "q_fdr": 3.7302154539592e-10
+    },
+    {
+      "x1": "x7",
+      "x2": "dv01",
+      "y": "x15",
+      "n": 174,
+      "b_x1": 0.504,
+      "b_x2": -0.016,
+      "b_interaction": -0.44,
+      "t_int": -4.545,
+      "p_int": 1.0400630809506613e-05,
+      "q_fdr": 4.160252323802645e-05
+    },
+    {
+      "x1": "x5",
+      "x2": "x7",
+      "y": "x11",
+      "n": 174,
+      "b_x1": 0.257,
+      "b_x2": 0.72,
+      "b_interaction": 0.657,
+      "t_int": 10.391,
+      "p_int": 6.84500648902634e-20,
+      "q_fdr": 1.0952010382442144e-18
+    },
+    {
+      "x1": "x6",
+      "x2": "x7",
+      "y": "x11",
+      "n": 174,
+      "b_x1": -0.038,
+      "b_x2": 0.896,
+      "b_interaction": 0.576,
+      "t_int": 9.898,
+      "p_int": 1.5844007797393738e-18,
+      "q_fdr": 1.267520623791499e-17
+    },
+    {
+      "x1": "x36",
+      "x2": "x23.1",
+      "y": "x15",
+      "n": 133,
+      "b_x1": 0.514,
+      "b_x2": 0.177,
+      "b_interaction": -0.165,
+      "t_int": -2.615,
+      "p_int": 0.009979249527020534,
+      "q_fdr": 0.026611332072054756
+    },
+    {
+      "x1": "x52",
+      "x2": "x72",
+      "y": "x11",
+      "n": 134,
+      "b_x1": 0.474,
+      "b_x2": 0.272,
+      "b_interaction": -0.12,
+      "t_int": -1.992,
+      "p_int": 0.04848399848370146,
+      "q_fdr": 0.1108205679627462
+    },
+    {
+      "x1": "x61.5",
+      "x2": "x36",
+      "y": "x15",
+      "n": 132,
+      "b_x1": 0.22,
+      "b_x2": 0.683,
+      "b_interaction": -0.244,
+      "t_int": -3.864,
+      "p_int": 0.0001764583300046481,
+      "q_fdr": 0.0005646666560148738
+    }
+  ],
+  "significant_interactions_fdr05": [
+    {
+      "x1": "x7",
+      "x2": "dv01",
+      "y": "x11",
+      "n": 174,
+      "b_x1": 0.76,
+      "b_x2": 0.088,
+      "b_interaction": -0.601,
+      "t_int": -6.962,
+      "p_int": 6.9941539761735e-11,
+      "q_fdr": 3.7302154539592e-10
+    },
+    {
+      "x1": "x7",
+      "x2": "dv01",
+      "y": "x15",
+      "n": 174,
+      "b_x1": 0.504,
+      "b_x2": -0.016,
+      "b_interaction": -0.44,
+      "t_int": -4.545,
+      "p_int": 1.0400630809506613e-05,
+      "q_fdr": 4.160252323802645e-05
+    },
+    {
+      "x1": "x5",
+      "x2": "x7",
+      "y": "x11",
+      "n": 174,
+      "b_x1": 0.257,
+      "b_x2": 0.72,
+      "b_interaction": 0.657,
+      "t_int": 10.391,
+      "p_int": 6.84500648902634e-20,
+      "q_fdr": 1.0952010382442144e-18
+    },
+    {
+      "x1": "x6",
+      "x2": "x7",
+      "y": "x11",
+      "n": 174,
+      "b_x1": -0.038,
+      "b_x2": 0.896,
+      "b_interaction": 0.576,
+      "t_int": 9.898,
+      "p_int": 1.5844007797393738e-18,
+      "q_fdr": 1.267520623791499e-17
+    },
+    {
+      "x1": "x36",
+      "x2": "x23.1",
+      "y": "x15",
+      "n": 133,
+      "b_x1": 0.514,
+      "b_x2": 0.177,
+      "b_interaction": -0.165,
+      "t_int": -2.615,
+      "p_int": 0.009979249527020534,
+      "q_fdr": 0.026611332072054756
+    },
+    {
+      "x1": "x61.5",
+      "x2": "x36",
+      "y": "x15",
+      "n": 132,
+      "b_x1": 0.22,
+      "b_x2": 0.683,
+      "b_interaction": -0.244,
+      "t_int": -3.864,
+      "p_int": 0.0001764583300046481,
+      "q_fdr": 0.0005646666560148738
+    }
+  ],
+  "significant_mediations": [
+    {
+      "X": "x7",
+      "M": "x36",
+      "Y": "x11",
+      "n": 133,
+      "path_a": 0.662,
+      "path_b": 0.284,
+      "indirect_ab": 0.188,
+      "ci95_lo": 0.096,
+      "ci95_hi": 0.303,
+      "direct_c_prime": 0.545,
+      "total_c": 0.733,
+      "pct_mediated": 25.6,
+      "significant_ci": true
+    },
+    {
+      "X": "x5",
+      "M": "x36",
+      "Y": "x11",
+      "n": 133,
+      "path_a": 0.6,
+      "path_b": 0.395,
+      "indirect_ab": 0.237,
+      "ci95_lo": 0.154,
+      "ci95_hi": 0.341,
+      "direct_c_prime": 0.416,
+      "total_c": 0.653,
+      "pct_mediated": 36.3,
+      "significant_ci": true
+    },
+    {
+      "X": "x6",
+      "M": "x36",
+      "Y": "x11",
+      "n": 133,
+      "path_a": 0.606,
+      "path_b": 0.396,
+      "indirect_ab": 0.24,
+      "ci95_lo": 0.146,
+      "ci95_hi": 0.353,
+      "direct_c_prime": 0.41,
+      "total_c": 0.65,
+      "pct_mediated": 36.9,
+      "significant_ci": true
+    },
+    {
+      "X": "x7",
+      "M": "x36",
+      "Y": "x15",
+      "n": 133,
+      "path_a": 0.662,
+      "path_b": 0.393,
+      "indirect_ab": 0.26,
+      "ci95_lo": 0.123,
+      "ci95_hi": 0.444,
+      "direct_c_prime": 0.28,
+      "total_c": 0.54,
+      "pct_mediated": 48.1,
+      "significant_ci": true
+    },
+    {
+      "X": "x72",
+      "M": "x36",
+      "Y": "x11",
+      "n": 133,
+      "path_a": 0.285,
+      "path_b": 0.597,
+      "indirect_ab": 0.17,
+      "ci95_lo": 0.064,
+      "ci95_hi": 0.296,
+      "direct_c_prime": 0.167,
+      "total_c": 0.337,
+      "pct_mediated": 50.5,
+      "significant_ci": true
+    },
+    {
+      "X": "x45",
+      "M": "x36",
+      "Y": "x15",
+      "n": 133,
+      "path_a": -0.297,
+      "path_b": 0.557,
+      "indirect_ab": -0.165,
+      "ci95_lo": -0.273,
+      "ci95_hi": -0.068,
+      "direct_c_prime": -0.07,
+      "total_c": -0.236,
+      "pct_mediated": 70.2,
+      "significant_ci": true
+    }
+  ],
+  "n_suppression_candidates": 0,
+  "n_simpson_sign_flips": 7,
+  "simpson_flips": [
+    {
+      "variable": "x5",
+      "label": "نظم خانواده COMPUTE x5u=MEAN(س18,س1",
+      "pooled_rho": 0.546,
+      "within_grade_r": 0.319
+    },
+    {
+      "variable": "x6",
+      "label": "صداقت خانواده COMPUTE x6u=MEAN(س33,",
+      "pooled_rho": 0.553,
+      "within_grade_r": 0.32
+    },
+    {
+      "variable": "x7",
+      "label": "انصاف خانواده COMPUTE x7u=MEAN(س44,",
+      "pooled_rho": 0.595,
+      "within_grade_r": 0.372
+    },
+    {
+      "variable": "x8",
+      "label": "مشروعیت خانواده COMPUTE x8u=MEAN(س6",
+      "pooled_rho": 0.474,
+      "within_grade_r": 0.237
+    },
+    {
+      "variable": "x9",
+      "label": "مذهب خانواده COMPUTE x9u=MEAN(س83,س",
+      "pooled_rho": 0.397,
+      "within_grade_r": 0.167
+    },
+    {
+      "variable": "x10",
+      "label": "هویت خانواده COMPUTE x10u=MEAN(س87,",
+      "pooled_rho": 0.455,
+      "within_grade_r": 0.23
+    },
+    {
+      "variable": "x46",
+      "label": "فرد اختلاف تلقی انصاف از خود و دیگر",
+      "pooled_rho": -0.267,
+      "within_grade_r": -0.131
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "n174_corr_comparison": [
+    {
+      "var": "x1",
+      "m_g10": 4.19,
+      "m_g11_raw": 1.56,
+      "m_g11_fixed": 4.44,
+      "r_n174_raw": 0.294,
+      "r_n174_fixed": 0.385,
+      "r_g11_raw": -0.326,
+      "r_g11_fixed": 0.326
+    },
+    {
+      "var": "x2",
+      "m_g10": 4.34,
+      "m_g11_raw": 1.66,
+      "m_g11_fixed": 4.34,
+      "r_n174_raw": 0.318,
+      "r_n174_fixed": 0.611,
+      "r_g11_raw": -0.6,
+      "r_g11_fixed": 0.6
+    },
+    {
+      "var": "x3",
+      "m_g10": 3.47,
+      "m_g11_raw": 2.51,
+      "m_g11_fixed": 3.49,
+      "r_n174_raw": 0.387,
+      "r_n174_fixed": 0.526,
+      "r_g11_raw": -0.421,
+      "r_g11_fixed": 0.421
+    },
+    {
+      "var": "x4",
+      "m_g10": 3.65,
+      "m_g11_raw": 2.46,
+      "m_g11_fixed": 3.54,
+      "r_n174_raw": 0.402,
+      "r_n174_fixed": 0.539,
+      "r_g11_raw": -0.365,
+      "r_g11_fixed": 0.365
+    },
+    {
+      "var": "x5",
+      "m_g10": 3.96,
+      "m_g11_raw": 2.03,
+      "m_g11_fixed": 3.97,
+      "r_n174_raw": 0.384,
+      "r_n174_fixed": 0.643,
+      "r_g11_raw": -0.531,
+      "r_g11_fixed": 0.531
+    },
+    {
+      "var": "x6",
+      "m_g10": 3.66,
+      "m_g11_raw": 2.39,
+      "m_g11_fixed": 3.61,
+      "r_n174_raw": 0.418,
+      "r_n174_fixed": 0.639,
+      "r_g11_raw": -0.497,
+      "r_g11_fixed": 0.497
+    },
+    {
+      "var": "x7",
+      "m_g10": 3.85,
+      "m_g11_raw": 2.22,
+      "m_g11_fixed": 3.78,
+      "r_n174_raw": 0.429,
+      "r_n174_fixed": 0.695,
+      "r_g11_raw": -0.494,
+      "r_g11_fixed": 0.494
+    },
+    {
+      "var": "x8",
+      "m_g10": 3.9,
+      "m_g11_raw": 1.86,
+      "m_g11_fixed": 4.14,
+      "r_n174_raw": 0.363,
+      "r_n174_fixed": 0.537,
+      "r_g11_raw": -0.484,
+      "r_g11_fixed": 0.484
+    },
+    {
+      "var": "x9",
+      "m_g10": 3.62,
+      "m_g11_raw": 2.33,
+      "m_g11_fixed": 3.67,
+      "r_n174_raw": 0.318,
+      "r_n174_fixed": 0.402,
+      "r_g11_raw": -0.301,
+      "r_g11_fixed": 0.301
+    },
+    {
+      "var": "x10",
+      "m_g10": 4.12,
+      "m_g11_raw": 1.82,
+      "m_g11_fixed": 4.17,
+      "r_n174_raw": 0.345,
+      "r_n174_fixed": 0.636,
+      "r_g11_raw": -0.643,
+      "r_g11_fixed": 0.643
+    }
+  ],
+  "cv_best_x11_raw": {
+    "state": "raw_unfixed",
+    "target": "x11",
+    "model": "RandomForest",
+    "cv_r2_mean": 0.384,
+    "cv_r2_std": 0.197,
+    "logo_r2_mean": -0.178
+  },
+  "cv_best_x11_fixed": {
+    "state": "g11_harmonized_6minus",
+    "target": "x11",
+    "model": "Ridge",
+    "cv_r2_mean": 0.467,
+    "cv_r2_std": 0.196,
+    "logo_r2_mean": 0.39
+  },
+  "cv_best_x15_raw": {
+    "state": "raw_unfixed",
+    "target": "x15",
+    "model": "RandomForest",
+    "cv_r2_mean": 0.256,
+    "cv_r2_std": 0.245,
+    "logo_r2_mean": -0.209
+  },
+  "cv_best_x15_fixed": {
+    "state": "g11_harmonized_6minus",
+    "target": "x15",
+    "model": "Ridge",
+    "cv_r2_mean": 0.339,
+    "cv_r2_std": 0.168,
+    "logo_r2_mean": 0.285
+  },
+  "n_family_quads_fdr05_after_fix": 0,
+  "n_family_ints_fdr05_after_fix": 2,
+  "v099_v100_check": {
+    "v099": {
+      "m10": 1.0,
+      "m11": 1.0,
+      "label": "جنسیت مدرسه"
+    },
+    "v100": {
+      "m10": 4.0,
+      "m11": 4.0,
+      "label": "نوع سازمانی مدرسه"
+    }
+  }
+}

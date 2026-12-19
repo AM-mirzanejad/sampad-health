@@ -1,0 +1,435 @@
+{
+  "n_rows": 174,
+  "n_cols": 449,
+  "exact_duplicates": 0,
+  "duplicate_case_ids": 0,
+  "all_missing_cols": [
+    "x18"
+  ],
+  "constant_cols": [
+    "dv02",
+    "v099"
+  ],
+  "near_constant_cols_gt90": [
+    {
+      "name": "dv02",
+      "top_val": 1.0,
+      "top_val_pct": 100.0,
+      "label": "منطقه"
+    },
+    {
+      "name": "dv13",
+      "top_val": 2.0,
+      "top_val_pct": 96.55,
+      "label": "طلاق پدر"
+    },
+    {
+      "name": "dv19",
+      "top_val": 2.0,
+      "top_val_pct": 98.28,
+      "label": "طلاق مادر"
+    },
+    {
+      "name": "v099",
+      "top_val": 1.0,
+      "top_val_pct": 100.0,
+      "label": "جنسیت مدرسه"
+    },
+    {
+      "name": "v151",
+      "top_val": 5.0,
+      "top_val_pct": 92.55,
+      "label": "مدرسه باید معلم توجه بیشتر به دانش آموز با شغل مهم والد"
+    }
+  ],
+  "type_counts": {
+    "ordinal_likert_4_or_5": 342,
+    "continuous_composite": 68,
+    "continuous_or_high_card": 11,
+    "continuous_numeric": 7,
+    "nominal_categorical": 6,
+    "discrete_ordinal_or_count": 4,
+    "binary": 4,
+    "numeric": 3,
+    "constant": 2,
+    "identifier": 1,
+    "empty_all_missing": 1
+  },
+  "role_counts": {
+    "raw_item_n134": 266,
+    "raw_item_n174": 87,
+    "predictor_composite_n134": 51,
+    "covariate_demographic": 22,
+    "predictor_composite_n174": 12,
+    "outcome": 5,
+    "exclude": 4,
+    "id_exclude": 1,
+    "metadata_flag": 1
+  },
+  "flag_counts": {
+    "PLANNED_MISS_G11": 272,
+    "MANY_IQR_OUTLIERS": 56,
+    "HIGH_MISS_GT20PCT": 38,
+    "LABEL_DIRECTION_TRAP": 7,
+    "MISSING_VAL_LABELS": 4,
+    "NEAR_CONSTANT_GT90PCT": 3,
+    "CONSTANT": 2,
+    "PARTIAL_MEAN_G11_BUG": 2,
+    "INVALID_OUTLIER_GT24H": 1,
+    "ALL_MISSING": 1
+  },
+  "logical_inconsistencies": [
+    {
+      "case": 710,
+      "grade": 7,
+      "check": "dv12_vs_dv11",
+      "values": "dv11=18.0, dv12=6.0"
+    },
+    {
+      "case": 733,
+      "grade": 7,
+      "check": "dv12_vs_dv11",
+      "values": "dv11=7.5, dv12=73.5"
+    },
+    {
+      "case": 902,
+      "grade": 9,
+      "check": "dv12_vs_dv11",
+      "values": "dv11=7.5, dv12=1.0"
+    },
+    {
+      "case": 926,
+      "grade": 9,
+      "check": "dv12_vs_dv11",
+      "values": "dv11=17.0, dv12=8.5"
+    },
+    {
+      "case": 819,
+      "grade": 10,
+      "check": "dv12_vs_dv11",
+      "values": "dv11=22.0, dv12=14.0"
+    },
+    {
+      "case": 853,
+      "grade": 10,
+      "check": "dv12_vs_dv11",
+      "values": "dv11=14.0, dv12=1.0"
+    },
+    {
+      "case": 750,
+      "grade": 7,
+      "check": "dv18_vs_dv17",
+      "values": "dv17=11.0, dv18=9.0"
+    }
+  ],
+  "missingness_vs_vars_all": {
+    "dv01": {
+      "spearman_r": 0.2089,
+      "p": 0.005673706443157606
+    },
+    "dv05": {
+      "spearman_r": 0.1917,
+      "p": 0.012548304794950501
+    },
+    "x11": {
+      "spearman_r": 0.015,
+      "p": 0.8437629585865214
+    },
+    "x12": {
+      "spearman_r": 0.0156,
+      "p": 0.8379727229178818
+    },
+    "x13": {
+      "spearman_r": 0.024,
+      "p": 0.7528007735736469
+    },
+    "x14": {
+      "spearman_r": -0.0219,
+      "p": 0.7742162966426928
+    },
+    "x15": {
+      "spearman_r": -0.0037,
+      "p": 0.961072538422079
+    }
+  },
+  "missingness_vs_vars_g7910": {
+    "dv01": {
+      "spearman_r": -0.7761,
+      "p": 3.29238716108489e-28
+    },
+    "dv05": {
+      "spearman_r": -0.7171,
+      "p": 8.335015755437552e-22
+    },
+    "x11": {
+      "spearman_r": 0.3244,
+      "p": 0.00013146280590327976
+    },
+    "x15": {
+      "spearman_r": 0.2726,
+      "p": 0.0014369306138745821
+    }
+  },
+  "straightliners_raw_ge20": [
+    {
+      "case": 705.0,
+      "grade": 7,
+      "raw_max_longstring": 20,
+      "ghq_max_longstring": 7,
+      "raw_sd": 8.45,
+      "x11": 3.5185,
+      "x15": 3.8333
+    },
+    {
+      "case": 708.0,
+      "grade": 7,
+      "raw_max_longstring": 21,
+      "ghq_max_longstring": 4,
+      "raw_sd": 4.715,
+      "x11": 3.5769,
+      "x15": 4.0
+    },
+    {
+      "case": 717.0,
+      "grade": 7,
+      "raw_max_longstring": 24,
+      "ghq_max_longstring": 5,
+      "raw_sd": 8.602,
+      "x11": 3.7037,
+      "x15": 4.0
+    },
+    {
+      "case": 718.0,
+      "grade": 7,
+      "raw_max_longstring": 25,
+      "ghq_max_longstring": 11,
+      "raw_sd": 9.828,
+      "x11": 3.7037,
+      "x15": 3.8333
+    },
+    {
+      "case": 720.0,
+      "grade": 7,
+      "raw_max_longstring": 29,
+      "ghq_max_longstring": 4,
+      "raw_sd": 4.983,
+      "x11": 3.1852,
+      "x15": 3.6667
+    },
+    {
+      "case": 721.0,
+      "grade": 7,
+      "raw_max_longstring": 26,
+      "ghq_max_longstring": 8,
+      "raw_sd": 9.445,
+      "x11": 3.4074,
+      "x15": 4.0
+    },
+    {
+      "case": 722.0,
+      "grade": 7,
+      "raw_max_longstring": 29,
+      "ghq_max_longstring": 6,
+      "raw_sd": 10.128,
+      "x11": 3.4815,
+      "x15": 4.0
+    },
+    {
+      "case": 725.0,
+      "grade": 7,
+      "raw_max_longstring": 26,
+      "ghq_max_longstring": 8,
+      "raw_sd": 9.826,
+      "x11": 3.6296,
+      "x15": 4.0
+    },
+    {
+      "case": 728.0,
+      "grade": 7,
+      "raw_max_longstring": 24,
+      "ghq_max_longstring": 8,
+      "raw_sd": 8.541,
+      "x11": 3.7037,
+      "x15": 4.0
+    },
+    {
+      "case": 729.0,
+      "grade": 7,
+      "raw_max_longstring": 22,
+      "ghq_max_longstring": 12,
+      "raw_sd": 7.672,
+      "x11": 3.6667,
+      "x15": 4.0
+    },
+    {
+      "case": 730.0,
+      "grade": 7,
+      "raw_max_longstring": 22,
+      "ghq_max_longstring": 7,
+      "raw_sd": 8.276,
+      "x11": 3.6667,
+      "x15": 4.0
+    },
+    {
+      "case": 732.0,
+      "grade": 7,
+      "raw_max_longstring": 20,
+      "ghq_max_longstring": 4,
+      "raw_sd": 10.084,
+      "x11": 3.4815,
+      "x15": 4.0
+    },
+    {
+      "case": 733.0,
+      "grade": 7,
+      "raw_max_longstring": 25,
+      "ghq_max_longstring": 7,
+      "raw_sd": 9.103,
+      "x11": 3.6667,
+      "x15": 4.0
+    },
+    {
+      "case": 739.0,
+      "grade": 7,
+      "raw_max_longstring": 21,
+      "ghq_max_longstring": 13,
+      "raw_sd": 5.447,
+      "x11": 3.8148,
+      "x15": 4.0
+    },
+    {
+      "case": 741.0,
+      "grade": 7,
+      "raw_max_longstring": 31,
+      "ghq_max_longstring": 12,
+      "raw_sd": 8.561,
+      "x11": 3.7407,
+      "x15": 4.0
+    },
+    {
+      "case": 743.0,
+      "grade": 7,
+      "raw_max_longstring": 25,
+      "ghq_max_longstring": 5,
+      "raw_sd": 10.411,
+      "x11": 3.3704,
+      "x15": 3.3333
+    },
+    {
+      "case": 750.0,
+      "grade": 7,
+      "raw_max_longstring": 20,
+      "ghq_max_longstring": 14,
+      "raw_sd": 6.254,
+      "x11": 3.7778,
+      "x15": 4.0
+    },
+    {
+      "case": 915.0,
+      "grade": 9,
+      "raw_max_longstring": 32,
+      "ghq_max_longstring": 4,
+      "raw_sd": 5.617,
+      "x11": 2.5926,
+      "x15": 2.6667
+    },
+    {
+      "case": 918.0,
+      "grade": 9,
+      "raw_max_longstring": 22,
+      "ghq_max_longstring": 5,
+      "raw_sd": 5.843,
+      "x11": 2.9259,
+      "x15": 3.8333
+    },
+    {
+      "case": 933.0,
+      "grade": 9,
+      "raw_max_longstring": 39,
+      "ghq_max_longstring": 9,
+      "raw_sd": 6.496,
+      "x11": 3.7778,
+      "x15": 4.0
+    },
+    {
+      "case": 938.0,
+      "grade": 9,
+      "raw_max_longstring": 41,
+      "ghq_max_longstring": 11,
+      "raw_sd": 8.801,
+      "x11": 3.7037,
+      "x15": 4.0
+    },
+    {
+      "case": 948.0,
+      "grade": 9,
+      "raw_max_longstring": 23,
+      "ghq_max_longstring": 5,
+      "raw_sd": 4.422,
+      "x11": 3.5556,
+      "x15": 3.8333
+    },
+    {
+      "case": 503.0,
+      "grade": 11,
+      "raw_max_longstring": 22,
+      "ghq_max_longstring": 9,
+      "raw_sd": 1.215,
+      "x11": 3.3333,
+      "x15": 3.8333
+    }
+  ],
+  "ghq_low_variance_lt030": [],
+  "missingness_by_grade": {
+    "7": {
+      "count": 51,
+      "min": 24,
+      "median": 25.0,
+      "mean": 25.98,
+      "max": 53
+    },
+    "9": {
+      "count": 40,
+      "min": 11,
+      "median": 12.0,
+      "mean": 11.9,
+      "max": 15
+    },
+    "10": {
+      "count": 43,
+      "min": 9,
+      "median": 9.0,
+      "mean": 12.63,
+      "max": 51
+    },
+    "11": {
+      "count": 40,
+      "min": 254,
+      "median": 254.0,
+      "mean": 254.32,
+      "max": 258
+    }
+  },
+  "x72_items_by_grade": {
+    "7": {
+      "min": 7,
+      "median": 9.0,
+      "max": 9
+    },
+    "9": {
+      "min": 9,
+      "median": 9.0,
+      "max": 9
+    },
+    "10": {
+      "min": 9,
+      "median": 9.0,
+      "max": 9
+    },
+    "11": {
+      "min": 3,
+      "median": 3.0,
+      "max": 3
+    }
+  }
+}

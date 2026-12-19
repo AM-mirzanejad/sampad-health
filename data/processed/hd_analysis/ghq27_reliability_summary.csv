@@ -1,0 +1,7 @@
+﻿scale,k_items,listwise_n,cronbach_alpha,min_citc,weakest_item,alpha_if_weakest_deleted
+GHQ_Total_27,27,148,0.923,-0.177,v094,0.934
+Somatic_6_x12,6,171,0.817,0.42,v077,0.819
+Anxiety_7_x13,7,171,0.827,0.353,v082,0.835
+Social_6_x14,6,166,0.768,0.295,v085,0.783
+Depression_7_with_v094,7,162,0.735,-0.223,v094,0.869
+Depression_6_x15_excl_v094,6,163,0.868,0.552,v096,0.865

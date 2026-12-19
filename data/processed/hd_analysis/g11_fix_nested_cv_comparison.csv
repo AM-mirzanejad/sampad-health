@@ -1,0 +1,17 @@
+﻿state,target,model,cv_r2_mean,cv_r2_std,logo_r2_mean
+raw_unfixed,x11,Ridge,0.138,0.155,-1.515
+raw_unfixed,x11,Lasso,0.11,0.097,-1.702
+raw_unfixed,x11,ElasticNet,0.12,0.091,-1.602
+raw_unfixed,x11,RandomForest,0.384,0.197,-0.178
+g11_harmonized_6minus,x11,Ridge,0.467,0.196,0.39
+g11_harmonized_6minus,x11,Lasso,0.453,0.19,0.298
+g11_harmonized_6minus,x11,ElasticNet,0.461,0.184,0.316
+g11_harmonized_6minus,x11,RandomForest,0.465,0.191,0.269
+raw_unfixed,x15,Ridge,0.107,0.124,-1.06
+raw_unfixed,x15,Lasso,0.08,0.089,-1.31
+raw_unfixed,x15,ElasticNet,0.101,0.084,-1.221
+raw_unfixed,x15,RandomForest,0.256,0.245,-0.209
+g11_harmonized_6minus,x15,Ridge,0.339,0.168,0.285
+g11_harmonized_6minus,x15,Lasso,0.311,0.198,0.138
+g11_harmonized_6minus,x15,ElasticNet,0.303,0.189,0.141
+g11_harmonized_6minus,x15,RandomForest,0.321,0.229,0.159

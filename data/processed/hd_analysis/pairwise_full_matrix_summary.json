@@ -1,0 +1,101 @@
+{
+  "total_raw_cols": 354,
+  "non_likert_raw_count": 11,
+  "composite_pairs_tested": 3321,
+  "composite_pairs_fdr_q05": 1536,
+  "composite_pairs_fdr_q01": 1298,
+  "composite_pairs_ge070_x": 57,
+  "composite_nonlin_gap_gt010": 112,
+  "raw_to_outcome_pairs_tested": 1765,
+  "raw_to_outcome_fdr_q05": 1238,
+  "raw_raw_total_possible": 62481,
+  "raw_raw_tested_min_n30": 61870,
+  "raw_raw_skipped_low_n": 611,
+  "raw_raw_fdr_q05": 18431,
+  "raw_raw_fdr_q01": 11260,
+  "raw_raw_abs_r_ge050": 1496,
+  "raw_raw_abs_r_ge070": 155,
+  "raw_raw_cross_domain_ge045": 200,
+  "top_vif_n174": [
+    {
+      "variable": "x7",
+      "vif": 13.14,
+      "n_complete": 169,
+      "sample": "n174_family"
+    },
+    {
+      "variable": "x2",
+      "vif": 10.75,
+      "n_complete": 169,
+      "sample": "n174_family"
+    },
+    {
+      "variable": "x6",
+      "vif": 10.01,
+      "n_complete": 169,
+      "sample": "n174_family"
+    },
+    {
+      "variable": "dv05",
+      "vif": 9.1,
+      "n_complete": 169,
+      "sample": "n174_family"
+    },
+    {
+      "variable": "dv01",
+      "vif": 8.86,
+      "n_complete": 169,
+      "sample": "n174_family"
+    }
+  ],
+  "top_vif_n134": [
+    {
+      "variable": "x40",
+      "vif": 8003.27,
+      "n_complete": 131,
+      "sample": "n134_full"
+    },
+    {
+      "variable": "x53",
+      "vif": 7786.84,
+      "n_complete": 131,
+      "sample": "n134_full"
+    },
+    {
+      "variable": "x52",
+      "vif": 1535.3,
+      "n_complete": 131,
+      "sample": "n134_full"
+    },
+    {
+      "variable": "x34",
+      "vif": 1258.08,
+      "n_complete": 131,
+      "sample": "n134_full"
+    },
+    {
+      "variable": "x42",
+      "vif": 48.59,
+      "n_complete": 131,
+      "sample": "n134_full"
+    },
+    {
+      "variable": "x43",
+      "vif": 46.02,
+      "n_complete": 131,
+      "sample": "n134_full"
+    },
+    {
+      "variable": "x31",
+      "vif": 42.5,
+      "n_complete": 131,
+      "sample": "n134_full"
+    },
+    {
+      "variable": "x68",
+      "vif": 42.34,
+      "n_complete": 131,
+      "sample": "n134_full"
+    }
+  ]
+}

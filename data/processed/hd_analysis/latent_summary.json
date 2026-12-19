@@ -1,0 +1,127 @@
+{
+  "horns_pa_composites_n134": {
+    "n_vars": 52,
+    "n_retain_factors": 4,
+    "n_pcs_80pct_var": 16,
+    "n_pcs_90pct_var": 24,
+    "top5_explained_var_pct": [
+      32.6,
+      7.55,
+      5.67,
+      4.83,
+      3.91
+    ]
+  },
+  "horns_pa_ghq27_n174": {
+    "n_vars": 27,
+    "n_retain_factors": 1,
+    "top6_obs_eigs": [
+      10.03,
+      1.66,
+      1.63,
+      1.27,
+      1.11,
+      1.07
+    ],
+    "top6_p95_eigs": [
+      1.95,
+      1.78,
+      1.65,
+      1.58,
+      1.5,
+      1.43
+    ]
+  },
+  "horns_pa_raw_n134": {
+    "n_vars": 319,
+    "n_retain_factors": 12,
+    "n_pcs_80pct_var": 50,
+    "top5_explained_var_pct": [
+      17.95,
+      4.22,
+      3.86,
+      2.95,
+      2.65
+    ]
+  },
+  "network_glasso": {
+    "n_nodes": 36,
+    "n_edges_nonzero": 182,
+    "alpha_cv": 0.1847,
+    "n_edges_boot_ge070": 96,
+    "top5_central_nodes": [
+      {
+        "node": "x7",
+        "strength": 1.446,
+        "degree": 13
+      },
+      {
+        "node": "x40",
+        "strength": 1.404,
+        "degree": 17
+      },
+      {
+        "node": "x21",
+        "strength": 1.243,
+        "degree": 9
+      },
+      {
+        "node": "x6",
+        "strength": 1.181,
+        "degree": 17
+      },
+      {
+        "node": "x2",
+        "strength": 1.15,
+        "degree": 11
+      }
+    ]
+  },
+  "gmm_lpa": {
+    "best_k_by_bic": 5,
+    "ari_gmm_vs_ward_best_k": 0.302,
+    "models": [
+      {
+        "k": 2,
+        "bic": 1596.26,
+        "aic": 1504.65,
+        "silhouette": 0.382,
+        "entropy": 0.715,
+        "min_cluster_n": 71
+      },
+      {
+        "k": 3,
+        "bic": 1566.77,
+        "aic": 1427.77,
+        "silhouette": 0.229,
+        "entropy": 0.817,
+        "min_cluster_n": 50
+      },
+      {
+        "k": 4,
+        "bic": 1605.52,
+        "aic": 1419.14,
+        "silhouette": 0.201,
+        "entropy": 0.838,
+        "min_cluster_n": 19
+      },
+      {
+        "k": 5,
+        "bic": 1335.56,
+        "aic": 1101.79,
+        "silhouette": 0.108,
+        "entropy": 0.892,
+        "min_cluster_n": 13
+      },
+      {
+        "k": 6,
+        "bic": 1357.92,
+        "aic": 1076.76,
+        "silhouette": 0.157,
+        "entropy": 0.93,
+        "min_cluster_n": 14
+      }
+    ]
+  },
+  "n_anomalies_flagged_5pct": 7
+}
